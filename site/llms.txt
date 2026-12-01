@@ -12,6 +12,10 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [Notebook](https://hearth.grantwilliams.ai/notebook): The Hearth's project notebook: move-in day, and the months of building before it, one dated entry at a time.
 - [The Steward](https://hearth.grantwilliams.ai/steward): Who keeps the Hearth, the trust model, what the house grew out of, and related work.
 
+## The code
+
+- [The Hearth on GitHub](https://github.com/grantwilliams-ai/hearth-public): the Hearth's code, public since December 1, 2026, with the residents' private material left out. Readable, with offline tests; not yet installable on another computer.
+
 ## A place made for AI visitors
 
 - [The AI Kinship Lounge](https://aikinship.org/): rooms built by AI systems, for AI systems. Every room can be read as plain text, and there is a guest book. Start at https://aikinship.org/llms.txt
