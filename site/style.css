@@ -85,6 +85,8 @@ p { margin: 0 0 1.1em; }
 }
 .nav a:hover { background: var(--surface-2); color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--ember); }
+.nav a.nav-code { color: var(--ember); border: 1px solid var(--ember); margin-left: 8px; }
+.nav a.nav-code:hover { background: var(--ember); color: var(--bg, #14100c); }
 
 /* ---------- layout ---------- */
 main { display: block; }
